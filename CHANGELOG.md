@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] — Unreleased candidate
+
+Aligns the 3D package version with the 2.1.0 SDK. Its existing Core and UI peer ranges accept 2.1.0.
+
 ## [2.0.8] — 2026-11-13 (unreleased candidate)
 
 - Restore ownership in the parent pnpm workspace and local Core/UI development dependencies.
