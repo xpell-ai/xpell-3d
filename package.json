@@ -1,6 +1,6 @@
 {
   "name": "@xpell/3d",
-  "version": "2.0.8",
+  "version": "2.1.0",
   "description": "Xpell UI 3D JS Framework",
   "publishConfig": {
     "access": "public"
