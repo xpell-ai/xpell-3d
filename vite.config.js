@@ -14,7 +14,9 @@ export default {
     minify: true,
     outDir: "dist",
     rollupOptions: {
-      external: ["three", "cannon-es", "three-to-cannon", "xpell-ui", "xpell-core"],
+      external: (id) =>
+        ["three", "cannon-es", "three-to-cannon", "xpell-ui", "xpell-core"].includes(id) ||
+        /^@xpell\/(?:core|ui)(?:\/|$)/.test(id),
       output: {
         exports: "named",
       },

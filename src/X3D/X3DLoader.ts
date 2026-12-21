@@ -30,19 +30,24 @@ type X3DLoaderStatus = {
 
 class _X3DLoader {
   loading: boolean = false;
-  dracoLoader!: DRACOLoader;
+  dracoLoader: DRACOLoader;
 
   constructor() {
-    this.loadDraco();
+    this.dracoLoader = this.createDracoLoader();
   }
 
   loadDraco() {
-    this.dracoLoader = new DRACOLoader();
-    this.dracoLoader.setDecoderPath(
+    this.dracoLoader = this.createDracoLoader();
+    this.dracoLoader.preload();
+  }
+
+  private createDracoLoader() {
+    const loader = new DRACOLoader();
+    loader.setDecoderPath(
       "https://www.gstatic.com/draco/versioned/decoders/1.5.6/"
     );
-    this.dracoLoader.setDecoderConfig({ type: "js" });
-    this.dracoLoader.preload();
+    loader.setDecoderConfig({ type: "js" });
+    return loader;
   }
 
   private _patchStatus(patch: Partial<X3DLoaderStatus> & Pick<X3DLoaderStatus, "_type">) {
