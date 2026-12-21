@@ -99,13 +99,14 @@
     "three": "^0.182.0",
     "cannon-es": "^0.20.0",
     "three-to-cannon": "^5.0.2",
-    "@xpell/core": "^2.0.8",
-    "@xpell/ui": "^2.0.8"
+    "@xpell/core": "workspace:*",
+    "@xpell/ui": "workspace:*"
   },
   "devDependencies": {
     "@xpell/core": "workspace:*",
     "@xpell/ui": "workspace:*",
     "@types/three": "^0.182.0",
+    "animate.css": "^4.1.1",
     "cannon-es": "^0.20.0",
     "three": "^0.182.0",
     "three-to-cannon": "^5.0.2",
