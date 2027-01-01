@@ -4,7 +4,8 @@
  * Library Entry Point
  */
 
- // const XFolder = "./src/" // unused -> remove (or keep if you plan to use it)
+// Keep emitting the existing animation stylesheet without bundling the UI peer.
+import "animate.css";
 
 export { X3D, X3DModule } from "./X3D/X3D";
 

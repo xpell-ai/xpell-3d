@@ -420,7 +420,8 @@ export class X3DObject extends XObject {
   }
 
   apply3DStateToThree() {
-    if (!this.__three_obj) return;
+    // Geometry and material wrappers also use getThreeObject(), but have no transform.
+    if (!this.__three_obj?.isObject3D) return;
     this.__three_obj.position.copy(this.__position);
     this.__three_obj.rotation.copy(this.__rotation);
     this.__three_obj.scale.copy(this.__scale);

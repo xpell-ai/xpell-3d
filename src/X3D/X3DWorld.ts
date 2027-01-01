@@ -11,7 +11,6 @@ import { CannonDebugRenderer } from "./X3DUtils";
 
 import { _xlog, _xu, _xd, _xem } from "@xpell/ui";
 
-import X3DLoader from "./X3DLoader";
 import type { X3DApp } from "./X3DApp";
 import type X3DObject from "./X3DObject";
 import { X3D } from "./X3D";
@@ -127,7 +126,6 @@ export class X3DWorld {
       _xlog.log("Physics engine is NOT Active");
     }
 
-    X3DLoader.loadDraco();
     createSceneBackgroundBasicHandlers(this);
   }
 
